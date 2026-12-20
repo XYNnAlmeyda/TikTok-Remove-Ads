@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTok NoAds (LSPosed)</string>
+    <string name="xposed_desc">Removes TikTok ads automatically across updates: AI Drama &amp; Minis interstitials, Mini Drama / Series ads, main feed &amp; AI Theater ads, and Splash / TopView ads.</string>
+</resources>

@@ -1,0 +1,29 @@
+# Build outputs & caches
+build/
+dist/
+out/
+__pycache__/
+*.pyc
+*.class
+*.dex
+
+# Never commit APKs or split bundles to Git history (publish APKs in GitHub Releases instead)
+*.apk
+*.apkm
+*.apks
+*.xapk
+*.aab
+*.idsig
+
+# Never commit private signing keystores
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
